@@ -1,0 +1,9 @@
+export '../app_data/app_data.dart';
+export '../content_page.dart';
+export '../detail_page.dart';
+export '../my_homepage.dart';
+export '../recent_contest.dart';
+export 'package:get/get.dart';
+export 'package:flutter/material.dart';
+export 'dart:convert';
+export '../controllers/details_controller.dart';
