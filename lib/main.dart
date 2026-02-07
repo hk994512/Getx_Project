@@ -1,27 +1,26 @@
-import './package/app_packages.dart';
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:getx_project/languages.dart';
+import './home_screen.dart';
 
-void main() {
-  runApp(const MyApp());
-}
+void main() => runApp(MyApp());
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
+      translations: Languages(),
       debugShowCheckedModeBanner: false,
-      title: 'Flutter Demo',
+      locale: Locale('en', 'US'),
+      fallbackLocale: Locale('en', 'US'),
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.deepPurple.shade500,
+        ),
       ),
-      initialRoute: '/',
-      getPages: [
-        GetPage(name: '/', page: () => MyHomePage()),
-        GetPage(name: '/details', page: () => DetailPage()),
-      ],
-      // home: MyHomePage(),
+      home: HomeScreen(),
     );
   }
 }
